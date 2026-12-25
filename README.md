@@ -13,6 +13,7 @@ I build practical AI systems: computer vision, LLM guardrails, data pipelines an
 | [TrueVision](https://github.com/Harshwardhancodler/TrueVision) | Image forgery / deepfake detection with CNN, MTCNN face detection, Grad-CAM explainability and ELA analysis, Gradio UI | Python, PyTorch, OpenCV, Gradio |
 | [AccuKnox AI Security](https://github.com/Harshwardhancodler/accuknox-ai-security) | Secure LLM agent with prompt-injection guardrails, tool allow-listing, PII redaction + 18-case red-team suite | Python, LLM Security |
 | [Smart Wardrobe](https://github.com/Harshwardhancodler/smart-wardrobe) | Weather-aware outfit recommendation using ML scoring + Weather API | Python, Node.js, Express, REST APIs |
+| [Book Management System](https://github.com/Harshwardhancodler/book-management-system) | Digital book record management — add, view, update, delete & search books with validation and persistent storage | Python, SQLite, CRUD, CLI |
 
 ## 🛠️ Skills
 **Languages:** Python · C++ · Java · SQL · JavaScript
